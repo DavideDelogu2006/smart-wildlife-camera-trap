@@ -1,0 +1,1 @@
+# smart-wildlife-camera-trap
