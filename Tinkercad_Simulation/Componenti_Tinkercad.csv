@@ -1,0 +1,12 @@
+﻿Nome,Quantità,Componente
+"2, 3, 4",3," Breadboard piccola"
+"U1",1," Arduino Uno R3"
+"DIST1",1," Sensore di distanza ad ultrasuoni (4 pin)"
+"R1",1," Fotoresistore"
+"R2",1,"10 kΩ Resistenza"
+"U2",1," Sensore di temperatura [TMP36]"
+"DGiorno",1,"Verde LED"
+"DNotte",1,"Rosso LED"
+"R3, R4",2,"1 kΩ Resistenza"
+"PIEZO1",1," Piezo"
+"U3",1," LCD 16 x 2"
